@@ -2,6 +2,7 @@ import { StatusBar, useColorScheme } from 'react-native';
 import {
   SafeAreaProvider,
 } from 'react-native-safe-area-context';
+import StackNavigator from './navigation/StackNavigator';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -9,6 +10,7 @@ function App() {
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+      <StackNavigator />
     </SafeAreaProvider>
   );
 }
