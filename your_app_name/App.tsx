@@ -3,14 +3,17 @@ import {
   SafeAreaProvider,
 } from 'react-native-safe-area-context';
 import StackNavigator from './navigation/StackNavigator';
+import { AuthProvider } from './AuthContext';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <StackNavigator />
+      <AuthProvider>
+        <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+        <StackNavigator />
+      </AuthProvider>
     </SafeAreaProvider>
   );
 }
