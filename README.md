@@ -1,1 +1,3 @@
-## This repo contains all the app templates that work
+Start with command :
+npx @react-native-community/cli@latest init your_app_name
+
